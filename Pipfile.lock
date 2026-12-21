@@ -252,10 +252,10 @@
         },
         "crawler-user-agents": {
             "hashes": [
-                "sha256:fe328a91c401d435ebe476b3b679ad0b26d08899aa75ed45abf7d7135d327108"
+                "sha256:468f388cfed276e3e24dcb7c0cc42c8b1d3a85d958e7f43f8f7df5bb13a2b9ee"
             ],
             "index": "pypi",
-            "version": "==1.98.0"
+            "version": "==1.100.0"
         },
         "detect-installer": {
             "hashes": [
@@ -1626,11 +1626,11 @@
         },
         "starlette": {
             "hashes": [
-                "sha256:46888dc77b765c260339ff1e0a60e99af9b3b7b2c99406f82659aa38d2fa289a",
-                "sha256:7a64dce8da5876dbb8d5d2e973c1c46e72afcdaa1ad69635a8162913e60c3649"
+                "sha256:1b1fea89bb142be4c71d5f5570ad4f113a418c5909c5bb351a69a041a4cd89dc",
+                "sha256:90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1"
             ],
             "markers": "python_version >= '3.11'",
-            "version": "==1.11.1"
+            "version": "==1.11.2"
         },
         "truststore": {
             "hashes": [
