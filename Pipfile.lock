@@ -252,10 +252,10 @@
         },
         "crawler-user-agents": {
             "hashes": [
-                "sha256:9c817046820a43cc47408c168732fb670388bac4696380feb9eafbf0e750d108"
+                "sha256:0ac541cce364618374c6b1c51b23daada17f609741a230d15f214e1b002afb14"
             ],
             "index": "pypi",
-            "version": "==1.103.0"
+            "version": "==1.105.0"
         },
         "detect-installer": {
             "hashes": [
